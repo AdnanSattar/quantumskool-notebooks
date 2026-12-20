@@ -5,6 +5,7 @@ Runnable code for the study notes on [quantumskool.com](https://www.quantumskool
 | Topic | Notebook | Open |
 |---|---|---|
 | The Bloch sphere | [bloch-sphere/bloch_sphere.ipynb](bloch-sphere/bloch_sphere.ipynb) | [Colab](https://colab.research.google.com/github/AdnanSattar/quantumskool-notebooks/blob/main/bloch-sphere/bloch_sphere.ipynb) |
+| Single-qubit gates are rotations | [single-qubit-gates/single_qubit_gates.ipynb](single-qubit-gates/single_qubit_gates.ipynb) | [Colab](https://colab.research.google.com/github/AdnanSattar/quantumskool-notebooks/blob/main/single-qubit-gates/single_qubit_gates.ipynb) |
 
 ## Run locally
 
